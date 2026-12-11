@@ -32,8 +32,8 @@ jobs:
         run: |
           touch local.properties
           chmod +x gradlew
-          ./gradlew assembleDevDebug
+          ./gradlew assembleDevBenchmark
       - uses: actions/upload-artifact@v4
         with:
           name: bitchord-shima
-          path: app/build/outputs/apk/dev/debug/*.apk
+          path: app/build/outputs/apk/dev/benchmark/*.apk
